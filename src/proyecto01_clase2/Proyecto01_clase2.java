@@ -24,7 +24,6 @@ public class Proyecto01_clase2 {
         n2=lectura.nextInt();
         suma=n1+n2;
         System.out.println("La suma es: "+suma);
-        
     }
     
 }
